@@ -1,0 +1,169 @@
+{
+  "checks": {
+    "blender_4_5_or_newer": {
+      "ok": true,
+      "detail": "4.5.18 LTS"
+    },
+    "metric_scene": {
+      "ok": true,
+      "detail": "METRIC"
+    },
+    "frame_range_1_48": {
+      "ok": true,
+      "detail": null
+    },
+    "fps_24": {
+      "ok": true,
+      "detail": 24
+    },
+    "no_linked_libraries": {
+      "ok": true,
+      "detail": null
+    },
+    "no_unpacked_external_images": {
+      "ok": true,
+      "detail": []
+    },
+    "mesh_objects_at_least_12": {
+      "ok": true,
+      "detail": 12
+    },
+    "materials_at_least_5": {
+      "ok": true,
+      "detail": 7
+    },
+    "live_modifier_types": {
+      "ok": true,
+      "detail": {
+        "PROBE_Jar": [
+          "BEVEL",
+          "SOLIDIFY"
+        ],
+        "PROBE_Lid": [
+          "BEVEL",
+          "ARMATURE"
+        ],
+        "PROBE_Lid_Seal": [
+          "SUBSURF",
+          "ARMATURE"
+        ],
+        "PROBE_Liquid": [
+          "NODES"
+        ],
+        "PROBE_Blade_Hub": [
+          "BEVEL",
+          "ARMATURE"
+        ]
+      }
+    },
+    "no_core_modifier_applied": {
+      "ok": true,
+      "detail": null
+    },
+    "armature_three_bones": {
+      "ok": true,
+      "detail": [
+        "ROOT",
+        "CTRL_Lid",
+        "CTRL_Blade"
+      ]
+    },
+    "armature_path": {
+      "ok": true,
+      "detail": null
+    },
+    "lid_limit_rotation": {
+      "ok": true,
+      "detail": [
+        "LIMIT_ROTATION"
+      ]
+    },
+    "real_armature_deformers": {
+      "ok": true,
+      "detail": [
+        "PROBE_Blade_1",
+        "PROBE_Blade_2",
+        "PROBE_Blade_Hub",
+        "PROBE_Lid",
+        "PROBE_Lid_Cap",
+        "PROBE_Lid_Seal"
+      ]
+    },
+    "action_data": {
+      "ok": true,
+      "detail": [
+        "PROBE_LidAndBlade"
+      ]
+    },
+    "fcurves_present": {
+      "ok": true,
+      "detail": 12
+    },
+    "lid_pose_changes": {
+      "ok": true,
+      "detail": [
+        0.0,
+        -1.3962633609771729
+      ]
+    },
+    "blade_pose_changes": {
+      "ok": true,
+      "detail": [
+        0.0,
+        9.062365531921387
+      ]
+    },
+    "geometry_nodes_animate": {
+      "ok": true,
+      "detail": [
+        0.03199074324220419,
+        0.568455845117569
+      ]
+    },
+    "armature_deforms_lid": {
+      "ok": true,
+      "detail": [
+        0.3409999907016754,
+        0.40942708872413885
+      ]
+    },
+    "driver_object": {
+      "ok": true,
+      "detail": null
+    },
+    "driver_expression_evaluates": {
+      "ok": true,
+      "detail": 1.2000000476837158
+    },
+    "camera_present": {
+      "ok": true,
+      "detail": "PROBE_Camera"
+    },
+    "camera_track_to": {
+      "ok": true,
+      "detail": [
+        "TRACK_TO"
+      ]
+    },
+    "render_engine": {
+      "ok": true,
+      "detail": "BLENDER_EEVEE_NEXT"
+    },
+    "resolution_at_least_960x540": {
+      "ok": true,
+      "detail": [
+        960,
+        540
+      ]
+    },
+    "preview_present": {
+      "ok": true,
+      "detail": 526004
+    }
+  },
+  "blender_version": "4.5.18 LTS",
+  "file": "native_probe.blend",
+  "checks_passed": 27,
+  "checks_total": 27,
+  "result": "PASS"
+}
